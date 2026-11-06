@@ -1,0 +1,54 @@
+{
+  "manifest_version": 3,
+  "name": "JobPilot AI - Job Application Assistant",
+  "version": "1.1.3",
+  "description": "JobPilot AI auto-apply assistant for supported job portals",
+  "permissions": [
+    "activeTab",
+    "storage",
+    "sidePanel",
+    "tabs",
+    "alarms",
+    "scripting"
+  ],
+  "host_permissions": [
+    "https://naukri.com/*",
+    "https://*.naukri.com/*",
+    "https://linkedin.com/*",
+    "https://*.linkedin.com/*",
+    "https://indeed.com/*",
+    "https://*.indeed.com/*",
+    "https://internshala.com/*",
+    "https://*.internshala.com/*",
+    "http://localhost:8000/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://naukri.com/*",
+        "https://*.naukri.com/*",
+        "https://linkedin.com/*",
+        "https://*.linkedin.com/*",
+        "https://indeed.com/*",
+        "https://*.indeed.com/*",
+        "https://internshala.com/*",
+        "https://*.internshala.com/*"
+      ],
+      "js": [
+        "config.js",
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_title": "Open JobPilot AI Side Panel"
+  },
+  "minimum_chrome_version": "114"
+}

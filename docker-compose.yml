@@ -1,0 +1,70 @@
+services:
+  web:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    ports:
+      - "3000:3000"
+    environment:
+      API_BASE_URL: http://php:8000/api
+      API_KEY: ${API_KEY:-}
+    depends_on:
+      php:
+        condition: service_started
+
+  php:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    ports:
+      - "8000:8000"
+    environment:
+      APP_ENV: local
+      DB_HOST: mysql
+      DB_PORT: 3306
+      DB_NAME: jobpilot
+      DB_USER: jobpilot
+      DB_PASS: jobpilot_local
+      REDIS_HOST: redis
+      MAX_DAILY_APPLICATIONS: ${MAX_DAILY_APPLICATIONS:-20}
+      ADZUNA_APP_ID: ${ADZUNA_APP_ID:-}
+      ADZUNA_APP_KEY: ${ADZUNA_APP_KEY:-}
+      ADZUNA_COUNTRY: ${ADZUNA_COUNTRY:-gb}
+    depends_on:
+      mysql:
+        condition: service_healthy
+
+  mysql:
+    image: mysql:8.4
+    environment:
+      MYSQL_DATABASE: jobpilot
+      MYSQL_USER: jobpilot
+      MYSQL_PASSWORD: jobpilot_local
+      MYSQL_ROOT_PASSWORD: jobpilot_root
+    volumes:
+      - mysql_data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-uroot", "-pjobpilot_root"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+    command: redis-server --appendonly yes
+
+  worker:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    command: ["php", "worker.php", "consume"]
+    environment:
+      JOB_QUEUE: default
+      REDIS_HOST: redis
+    depends_on:
+      - redis
+
+volumes:
+  mysql_data:

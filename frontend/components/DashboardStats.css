@@ -1,0 +1,191 @@
+/* Dashboard Stats Component Styles */
+
+.dashboard-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.stat-card {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.stat-card h3 {
+  margin: 0 0 16px 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: #333;
+}
+
+/* Daily Cap Progress Bar */
+.daily-cap .progress-bar-container {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.daily-cap .progress-bar {
+  flex: 1;
+  height: 12px;
+  background: #e0e0e0;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.daily-cap .progress-fill {
+  height: 100%;
+  transition: width 0.3s ease;
+  border-radius: 6px;
+}
+
+.daily-cap .progress-text {
+  font-weight: 600;
+  font-size: 16px;
+  color: #667eea;
+  min-width: 60px;
+  text-align: right;
+}
+
+.stat-subtitle {
+  margin: 0;
+  font-size: 14px;
+  color: #666;
+}
+
+/* Review Queue Counts */
+.queue-counts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.queue-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 12px;
+  background: #f5f7fa;
+  border-radius: 8px;
+}
+
+.queue-label {
+  font-size: 12px;
+  color: #666;
+  margin-bottom: 4px;
+}
+
+.queue-count {
+  font-size: 24px;
+  font-weight: 600;
+  color: #667eea;
+}
+
+/* Recent Applications List */
+.applications-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.application-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.application-item:last-child {
+  border-bottom: none;
+}
+
+.app-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.app-company {
+  font-weight: 600;
+  color: #333;
+}
+
+.app-role {
+  font-size: 14px;
+  color: #666;
+}
+
+.app-location {
+  font-size: 12px;
+  color: #999;
+}
+
+.app-meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+}
+
+.app-status {
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.status-saved {
+  background: #e3f2fd;
+  color: #1976d2;
+}
+
+.status-preparing {
+  background: #fff3e0;
+  color: #f57c00;
+}
+
+.status-ready {
+  background: #e8f5e9;
+  color: #388e3c;
+}
+
+.status-approved {
+  background: #f3e5f5;
+  color: #7b1fa2;
+}
+
+.status-applied {
+  background: #e0f2f1;
+  color: #00796b;
+}
+
+.app-source {
+  font-size: 11px;
+  color: #999;
+  text-transform: capitalize;
+}
+
+.no-data {
+  text-align: center;
+  color: #999;
+  padding: 20px;
+  margin: 0;
+}
+
+.loading, .error {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: 40px;
+  color: #666;
+}
+
+.error {
+  color: #e74c3c;
+}

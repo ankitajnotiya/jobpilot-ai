@@ -1,0 +1,125 @@
+{
+  "dashboard": {
+    "user": {
+      "name": "Aarav Sharma",
+      "email": "aarav.sharma@example.com"
+    },
+    "stats": {
+      "applicationsToday": 4,
+      "dailyLimit": 20,
+      "totalApplications": 18,
+      "interviews": 3,
+      "profileViews": 128
+    },
+    "weeklyActivity": [
+      { "day": "Mon", "count": 3 },
+      { "day": "Tue", "count": 5 },
+      { "day": "Wed", "count": 2 },
+      { "day": "Thu", "count": 6 },
+      { "day": "Fri", "count": 4 },
+      { "day": "Sat", "count": 1 },
+      { "day": "Sun", "count": 3 }
+    ],
+    "activity": [
+      { "title": "Application sent", "detail": "Frontend Developer · Razorpay", "time": "12 min ago", "tone": "success" },
+      { "title": "Recruiter viewed your profile", "detail": "Meesho · Product Engineering", "time": "1 hour ago", "tone": "blue" },
+      { "title": "Resume match completed", "detail": "Full-Stack PHP Resume · 91% match", "time": "3 hours ago", "tone": "purple" }
+    ]
+  },
+  "appliedHistory": [
+    { "id": 1, "company": "Razorpay", "role": "Frontend Developer", "portal": "LinkedIn", "date": "2026-11-05", "status": "Success", "atsScore": 91 },
+    { "id": 2, "company": "Meesho", "role": "React Engineer", "portal": "Naukri", "date": "2026-11-04", "status": "Success", "atsScore": 88 },
+    { "id": 3, "company": "Swiggy", "role": "UI Engineer", "portal": "LinkedIn", "date": "2026-11-03", "status": "Success", "atsScore": 86 },
+    { "id": 4, "company": "CRED", "role": "Frontend Engineer", "portal": "Wellfound", "date": "2026-11-03", "status": "Failed", "atsScore": 73 },
+    { "id": 5, "company": "Freshworks", "role": "Software Engineer", "portal": "Naukri", "date": "2026-11-02", "status": "Success", "atsScore": 89 },
+    { "id": 6, "company": "PhonePe", "role": "React Developer", "portal": "LinkedIn", "date": "2026-11-01", "status": "Success", "atsScore": 93 },
+    { "id": 7, "company": "Groww", "role": "Frontend Developer", "portal": "Company Site", "date": "2026-10-31", "status": "Failed", "atsScore": 78 },
+    { "id": 8, "company": "Zerodha", "role": "Web Developer", "portal": "LinkedIn", "date": "2026-10-30", "status": "Success", "atsScore": 84 },
+    { "id": 9, "company": "Paytm", "role": "Full-Stack Engineer", "portal": "Naukri", "date": "2026-10-29", "status": "Success", "atsScore": 90 },
+    { "id": 10, "company": "Dream11", "role": "Frontend Engineer", "portal": "Wellfound", "date": "2026-10-28", "status": "Success", "atsScore": 87 },
+    { "id": 11, "company": "Urban Company", "role": "React Developer", "portal": "LinkedIn", "date": "2026-10-27", "status": "Failed", "atsScore": 69 },
+    { "id": 12, "company": "Postman", "role": "UI Developer", "portal": "Company Site", "date": "2026-10-26", "status": "Success", "atsScore": 95 },
+    { "id": 13, "company": "BrowserStack", "role": "Frontend Developer", "portal": "Naukri", "date": "2026-10-25", "status": "Success", "atsScore": 82 },
+    { "id": 14, "company": "ShareChat", "role": "Software Engineer", "portal": "LinkedIn", "date": "2026-10-24", "status": "Success", "atsScore": 88 },
+    { "id": 15, "company": "Ola Electric", "role": "Web Engineer", "portal": "Wellfound", "date": "2026-10-23", "status": "Failed", "atsScore": 75 },
+    { "id": 16, "company": "CoinDCX", "role": "React Engineer", "portal": "Company Site", "date": "2026-10-22", "status": "Success", "atsScore": 92 },
+    { "id": 17, "company": "Juspay", "role": "Frontend Developer", "portal": "Naukri", "date": "2026-10-21", "status": "Success", "atsScore": 85 },
+    { "id": 18, "company": "Lenskart", "role": "UI Engineer", "portal": "LinkedIn", "date": "2026-10-20", "status": "Success", "atsScore": 80 }
+  ],
+  "recruiterAnalytics": {
+    "totalViews": 128,
+    "weeklyGainPercent": 18.6,
+    "topKeywords": [
+      { "keyword": "React", "count": 42 },
+      { "keyword": "Frontend", "count": 35 },
+      { "keyword": "TypeScript", "count": 27 },
+      { "keyword": "Next.js", "count": 19 },
+      { "keyword": "PHP", "count": 12 }
+    ],
+    "viewsFeed": [
+      { "company": "Meesho", "role": "Senior Technical Recruiter", "date": "2026-11-06T09:15:00+05:30" },
+      { "company": "Razorpay", "role": "Talent Acquisition", "date": "2026-11-05T16:40:00+05:30" },
+      { "company": "Freshworks", "role": "Engineering Recruiter", "date": "2026-11-05T11:20:00+05:30" },
+      { "company": "Postman", "role": "Technical Recruiting", "date": "2026-11-04T14:10:00+05:30" },
+      { "company": "PhonePe", "role": "Talent Partner", "date": "2026-11-03T10:35:00+05:30" },
+      { "company": "Groww", "role": "Recruitment Team", "date": "2026-11-02T13:05:00+05:30" }
+    ]
+  },
+  "jobFeed": [
+    { "id": 101, "company": "Razorpay", "role": "Frontend Developer", "location": "Bengaluru · Hybrid", "salary": "₹18–26 LPA", "match": 94, "portal": "LinkedIn", "posted": "2 days ago", "skills": ["React", "TypeScript", "Next.js"] },
+    { "id": 102, "company": "Meesho", "role": "React Engineer", "location": "Bengaluru · Hybrid", "salary": "₹16–24 LPA", "match": 91, "portal": "Naukri", "posted": "1 day ago", "skills": ["React", "JavaScript", "CSS"] },
+    { "id": 103, "company": "Postman", "role": "UI Engineer", "location": "Remote · India", "salary": "₹20–30 LPA", "match": 89, "portal": "Company Site", "posted": "3 days ago", "skills": ["React", "Design Systems", "Testing"] },
+    { "id": 104, "company": "PhonePe", "role": "Frontend Engineer", "location": "Bengaluru · On-site", "salary": "₹18–28 LPA", "match": 87, "portal": "LinkedIn", "posted": "Today", "skills": ["React", "TypeScript", "Performance"] },
+    { "id": 105, "company": "Freshworks", "role": "Software Engineer", "location": "Chennai · Hybrid", "salary": "₹14–22 LPA", "match": 84, "portal": "Naukri", "posted": "4 days ago", "skills": ["React", "Node.js", "APIs"] },
+    { "id": 106, "company": "CRED", "role": "Frontend Developer", "location": "Bengaluru · Hybrid", "salary": "₹22–32 LPA", "match": 82, "portal": "Wellfound", "posted": "1 day ago", "skills": ["React", "Animation", "Accessibility"] }
+  ],
+  "reviewQueue": [
+    { "id": 201, "company": "CRED", "role": "Frontend Developer", "match": 92, "resume": "Frontend React Resume", "reason": "High match · Review before applying" },
+    { "id": 202, "company": "Postman", "role": "UI Engineer", "match": 89, "resume": "Frontend React Resume", "reason": "New role · Review cover letter" },
+    { "id": 203, "company": "Freshworks", "role": "Software Engineer", "match": 84, "resume": "Full-Stack PHP Resume", "reason": "Within your salary range" }
+  ],
+  "tracker": {
+    "stages": [
+      { "label": "Saved", "count": 8, "tone": "purple" },
+      { "label": "Preparing", "count": 4, "tone": "blue" },
+      { "label": "Applied", "count": 18, "tone": "indigo" },
+      { "label": "Interview", "count": 3, "tone": "green" }
+    ],
+    "events": [
+      { "company": "Razorpay", "role": "Frontend Developer", "status": "Interview", "date": "2026-11-05", "note": "Recruiter screening scheduled" },
+      { "company": "Meesho", "role": "React Engineer", "status": "Applied", "date": "2026-11-04", "note": "Application submitted" },
+      { "company": "Swiggy", "role": "UI Engineer", "status": "Review", "date": "2026-11-03", "note": "Profile viewed by hiring team" },
+      { "company": "PhonePe", "role": "React Developer", "status": "Applied", "date": "2026-11-01", "note": "Application submitted" }
+    ]
+  },
+  "resumes": [
+    { "id": "react", "name": "Frontend React Resume", "role": "Frontend Developer", "updated": "Nov 04, 2026", "score": 92, "primary": true, "skills": ["React", "TypeScript", "Next.js", "Accessibility"] },
+    { "id": "php", "name": "Full-Stack PHP Resume", "role": "Full-Stack Developer", "updated": "Oct 28, 2026", "score": 87, "primary": false, "skills": ["PHP", "Laravel", "MySQL", "React"] }
+  ],
+  "portals": [
+    { "name": "LinkedIn", "status": "Connected", "lastSync": "5 minutes ago", "jobsFound": 42, "initials": "in", "tone": "blue" },
+    { "name": "Naukri", "status": "Connected", "lastSync": "18 minutes ago", "jobsFound": 28, "initials": "N", "tone": "orange" },
+    { "name": "Wellfound", "status": "Connected", "lastSync": "1 hour ago", "jobsFound": 16, "initials": "W", "tone": "green" },
+    { "name": "Company Site", "status": "Not connected", "lastSync": "Connect to sync jobs", "jobsFound": 0, "initials": "↗", "tone": "purple" }
+  ],
+  "rules": [
+    { "id": "daily-limit", "title": "Daily application limit", "description": "Keep applications within your daily safety limit.", "value": "20 applications / day", "enabled": true },
+    { "id": "min-match", "title": "Minimum match score", "description": "Only surface roles that match your experience.", "value": "75% match or higher", "enabled": true },
+    { "id": "review-first", "title": "Review before applying", "description": "Keep final control over every application.", "value": "Approval required", "enabled": true },
+    { "id": "remote-only", "title": "Prioritize remote roles", "description": "Include hybrid opportunities in your results.", "value": "Remote + hybrid", "enabled": false }
+  ],
+  "notifications": [
+    { "id": 301, "title": "Your profile got a new view", "message": "A recruiter from Meesho viewed your profile.", "time": "15 min ago", "read": false, "type": "profile" },
+    { "id": 302, "title": "Strong job match found", "message": "Frontend Developer at Razorpay matches 94% of your profile.", "time": "2 hours ago", "read": false, "type": "job" },
+    { "id": 303, "title": "Application update", "message": "Your application to Swiggy is being reviewed.", "time": "Yesterday", "read": true, "type": "application" },
+    { "id": 304, "title": "Resume insights are ready", "message": "Your Frontend React Resume has an ATS score of 92.", "time": "Nov 04", "read": true, "type": "resume" }
+  ],
+  "settings": {
+    "profile": { "name": "Aarav Sharma", "email": "aarav.sharma@example.com", "role": "Frontend Developer", "location": "Bengaluru, India" },
+    "preferences": [
+      { "id": "job-alerts", "title": "Job match alerts", "description": "Get notified when strong matching roles appear.", "enabled": true },
+      { "id": "application-updates", "title": "Application updates", "description": "Receive updates when an application status changes.", "enabled": true },
+      { "id": "weekly-digest", "title": "Weekly summary", "description": "A short weekly recap of your job search.", "enabled": false }
+    ]
+  }
+}

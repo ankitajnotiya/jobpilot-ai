@@ -1,0 +1,68 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run backend Phinx migrations",
+			"type": "shell",
+			"command": "composer",
+			"args": [
+				"--working-dir=backend",
+				"db:migrate"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Check database migration status",
+			"type": "shell",
+			"command": "composer",
+			"args": [
+				"--working-dir=backend",
+				"db:status"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Inspect recency database columns",
+			"type": "shell",
+			"command": "php",
+			"args": [
+				"-r",
+				"require 'backend/config.php'; require 'backend/src/DatabaseConnection.php'; $pdo=App\\DatabaseConnection::create(); foreach ([['automation_rules','max_job_age_days'],['job_queue','status'],['job_queue','portal_name']] as [$table,$column]) { $stmt=$pdo->prepare('SELECT COLUMN_TYPE FROM information_schema.COLUMNS WHERE TABLE_SCHEMA=DATABASE() AND TABLE_NAME=? AND COLUMN_NAME=?'); $stmt->execute([$table,$column]); $type=$stmt->fetchColumn(); echo $table.'.'.$column.'='.($type ?: 'MISSING').PHP_EOL; }"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Inspect recency columns safely",
+			"type": "shell",
+			"command": "php",
+			"args": [
+				"backend/check_recency_schema.php"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Apply required recency schema",
+			"type": "shell",
+			"command": "php",
+			"args": [
+				"backend/apply_recency_schema.php"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Verify recency schema is applied",
+			"type": "shell",
+			"command": "php",
+			"args": [
+				"backend/apply_recency_schema.php"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		}
+	]
+}
