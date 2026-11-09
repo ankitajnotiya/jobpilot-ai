@@ -1,0 +1,7 @@
+[build]
+  base = "frontend/netlify-demo"
+  command = "npm run build"
+  publish = "frontend/netlify-demo/out"
+
+[build.environment]
+  NEXT_PUBLIC_DEMO_MODE = "true"
